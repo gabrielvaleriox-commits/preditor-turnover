@@ -4,7 +4,7 @@ Ferramenta web que identifica **os fatores que mais pesam nos desligamentos** e 
 
 Projeto derivado do meu TCC no MBA, reescrito como Web App em **Google Apps Script**, com o modelo rodando 100% no navegador.
 
-🔗 **Demonstração:** [abrir o app](LINK_DO_APP)
+🔗 **Demonstração:** [abrir o app](https://script.google.com/macros/s/AKfycbwRGylTZgXykihcmeM2wV8Mo5uKFO-xVx1MLITIV2NfvqByHkK48PillJaX2C1hPccJ/exec)
 
 ![Tela inicial](docs/tela-inicial.png)
 
